@@ -175,3 +175,17 @@ EloraSalon menggunakan MySQL dengan tabel utama sebagai berikut:
 
 1. Septi – 10124197
 2. Aulia Adzmi Ramadhani – 10124219
+
+## Kontribusi
+Septi (10124197)
+1. Membuat laporan bagian login dan CRUD.
+2. Membuat ERD untuk tabel Users, Employees, Employee_Schedules, dan Branches.
+3. Membuat menu Admin: Pegawai, Akun Pegawai, Jadwal Pegawai, dan Reservasi.
+4. Membuat menu Pegawai: Dashboard dan Reservasi.
+5. Membuat menu Pelanggan: Beranda dan Cabang.
+Aulia Adzmi Ramadhani (10124219)
+1. Membuat laporan bagian deskripsi aplikasi, permasalahan, dan fitur aplikasi.
+2. Membuat ERD untuk tabel Reservations, Reservation_Details, dan Services.
+3. Membuat menu Admin: Dashboard, Cabang, dan Layanan.
+4. Membuat menu Pegawai: Jadwal Kerja dan Informasi Layanan.
+5. Membuat menu Pelanggan: Form Reservasi (pilih layanan, hitung total, dan cek jam), Kode Booking, dan Bukti Reservasi.
