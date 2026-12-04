@@ -183,6 +183,7 @@ Septi (10124197)
 3. Membuat menu Admin: Pegawai, Akun Pegawai, Jadwal Pegawai, dan Reservasi.
 4. Membuat menu Pegawai: Dashboard dan Reservasi.
 5. Membuat menu Pelanggan: Beranda dan Cabang.
+
 Aulia Adzmi Ramadhani (10124219)
 1. Membuat laporan bagian deskripsi aplikasi, permasalahan, dan fitur aplikasi.
 2. Membuat ERD untuk tabel Reservations, Reservation_Details, dan Services.
