@@ -8,7 +8,7 @@ Pelanggan dapat melihat informasi cabang dan layanan salon, memilih layanan, men
 
 ## Fitur Utama
 
-### Pelanggan
+### 1. Pelanggan
 - Melihat informasi cabang salon.
 - Melihat informasi layanan, harga, dan estimasi durasi.
 - Memilih layanan yang ingin dipesan.
@@ -17,7 +17,7 @@ Pelanggan dapat melihat informasi cabang dan layanan salon, memilih layanan, men
 - Melakukan reservasi tanpa registrasi atau login.
 - Melihat konfirmasi reservasi.
 
-### Admin
+### 2. Admin
 - Login ke sistem.
 - Mengelola data cabang salon.
 - Mengelola data layanan salon.
@@ -26,7 +26,7 @@ Pelanggan dapat melihat informasi cabang dan layanan salon, memilih layanan, men
 - Melihat dan mengelola data reservasi.
 - Memperbarui status reservasi.
 
-### Pegawai
+### 3. Pegawai
 - Login ke sistem.
 - Melihat dashboard pegawai.
 - Melihat daftar dan detail reservasi.
@@ -46,75 +46,132 @@ Pelanggan dapat melihat informasi cabang dan layanan salon, memilih layanan, men
 
 ## Instalasi dan Menjalankan Aplikasi
 
-1. Clone repository:
+### 1. Clone Repository
 
-   ```bash
-   git clone [https://github.com/auliaadzr/EloraSalon.git]
-   ```
+```bash
+git clone https://github.com/auliaadzr/EloraSalon.git
+```
 
-2. Masuk ke direktori project:
+### 2. Masuk ke Direktori Project
 
-   ```bash
-   cd elorasalon
-   ```
+```bash
+cd EloraSalon
+```
 
-3. Install dependency Laravel:
+### 3. Install Dependency Laravel
 
-   ```bash
-   composer install
-   ```
+```bash
+composer install
+```
 
-4. Salin file konfigurasi:
+### 4. Membuat File Konfigurasi .env
 
-   ```bash
-   cp .env.example .env
-   ```
+Salin file `.env.example`, kemudian ubah nama salinannya menjadi `.env`.
 
-   Pada Windows, file `.env.example` juga dapat disalin dan diubah namanya menjadi `.env`.
+Pada Windows, buka terminal di dalam folder project, kemudian jalankan:
 
-5. Buat application key:
+```bash
+copy .env.example .env
+```
 
-   ```bash
-   php artisan key:generate
-   ```
+### 5. Konfigurasi File .env
 
-6. Buat database MySQL dengan nama `elorasalon`, kemudian sesuaikan konfigurasi database pada file `.env`.
+Buka file `.env`, kemudian sesuaikan konfigurasi database dengan pengaturan MySQL yang digunakan.
 
-7. Jalankan migration:
+Buat database dengan nama `elorasalon` melalui phpMyAdmin, kemudian pastikan konfigurasi berikut sudah sesuai:
 
-   ```bash
-   php artisan migrate
-   ```
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=elorasalon
+DB_USERNAME=your_database_username
+DB_PASSWORD=your_database_password
+```
 
-8. Install dependency frontend:
+Ubah konfigurasi session menjadi:
 
-   ```bash
-   npm install
-   ```
+```env
+SESSION_DRIVER=file
+```
 
-9. Jalankan aplikasi:
+Simpan perubahan pada file `.env`.
 
-   ```bash
-   php artisan serve
-   ```
+**Catatan:** Sesuaikan username dan password database dengan konfigurasi MySQL masing-masing.
 
-10. Buka aplikasi melalui:
+### 6. Generate Application Key
 
-   `http://127.0.0.1:8000`
+Jalankan perintah berikut:
+
+```bash
+php artisan key:generate
+```
+
+### 7. Menjalankan Migration
+
+Jalankan perintah berikut untuk membuat tabel-tabel database:
+
+```bash
+php artisan migrate
+```
+
+### 8. Memasukkan Data Awal ke Database (Seeder)
+
+Jalankan perintah berikut:
+
+```bash
+php artisan db:seed
+```
+
+Perintah tersebut digunakan untuk memasukkan data awal ke dalam database sesuai dengan Seeder yang tersedia pada aplikasi.
+
+### 9. Install Dependency Frontend
+
+```bash
+npm install
+```
+
+### 10. Build Asset Frontend
+
+```bash
+npm run build
+```
+
+### 11. Menjalankan Aplikasi
+
+Jalankan server Laravel menggunakan perintah:
+
+```bash
+php artisan serve
+```
+
+### 12. Membuka Aplikasi
+
+Setelah server berhasil dijalankan, aplikasi dapat diakses melalui alamat berikut:
+
+**Halaman Pelanggan:**
+
+http://127.0.0.1:8000
+
+**Halaman Login Admin dan Pegawai:**
+
+http://127.0.0.1:8000/login
+
+Pelanggan dapat langsung menggunakan halaman reservasi tanpa login. Sementara itu, admin dan pegawai perlu login menggunakan akun yang telah disediakan.
 
 ## Struktur Database
 
-EloraSalon menggunakan MySQL dengan tabel utama:
+EloraSalon menggunakan MySQL dengan tabel utama sebagai berikut:
 
-- `users`
-- `branches`
-- `employees`
-- `services`
-- `employee_schedules`
-- `reservations`
-- `reservation_details`
+1. `users`
+2. `branches`
+3. `employees`
+4. `services`
+5. `employee_schedules`
+6. `reservations`
+7. `reservation_details`
 
 ## Anggota Kelompok
 
-1. [Septi] – [10124197]
-2. [Aulia Adzmi Ramadhani] – [10124219]
+1. Septi – 10124197
+2. Aulia Adzmi Ramadhani – 10124219
